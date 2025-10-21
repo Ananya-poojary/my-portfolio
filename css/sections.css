@@ -1,0 +1,102 @@
+/* Education Timeline */
+.education-item {
+    padding: 25px;
+    margin: 20px 0;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.1));
+    border-left: 4px solid #667eea;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.education-item:hover {
+    transform: translateX(10px);
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(118, 75, 162, 0.2));
+}
+
+.education-title {
+    font-size: 1.4em;
+    color: #a5b4fc;
+    margin-bottom: 10px;
+}
+
+.education-details {
+    color: #e0e7ff;
+    margin: 5px 0;
+}
+
+.gpa {
+    display: inline-block;
+    padding: 5px 15px;
+    background: rgba(102, 126, 234, 0.3);
+    border-radius: 20px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Projects */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.project-card {
+    padding: 25px;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.15), rgba(118, 75, 162, 0.15));
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(102, 126, 234, 0.2);
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(102, 126, 234, 0.3);
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.25), rgba(118, 75, 162, 0.25));
+}
+
+.project-title {
+    font-size: 1.3em;
+    color: #a5b4fc;
+    margin-bottom: 10px;
+}
+
+.project-subtitle {
+    color: #667eea;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* Languages */
+.languages-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.language-item {
+    flex: 1;
+    min-width: 200px;
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(118, 75, 162, 0.2));
+    border-radius: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.language-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+}
+
+.language-name {
+    font-size: 1.2em;
+    color: #a5b4fc;
+    margin-bottom: 5px;
+}
+
+.language-level {
+    color: #667eea;
+    font-size: 0.9em;
+}

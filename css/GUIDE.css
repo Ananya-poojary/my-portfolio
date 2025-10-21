@@ -1,0 +1,60 @@
+/* 
+ * QUICK REFERENCE GUIDE
+ * 
+ * This file explains what each CSS file contains and when to edit them.
+ */
+
+/*
+ * base.css
+ * - Global resets (* selector)
+ * - Body styling (background, fonts)
+ * - Container layout
+ * - Base section styles (.section, .section-title)
+ * - Profile text styles
+ * 
+ * EDIT WHEN: Changing overall layout, fonts, or base section appearance
+ */
+
+/*
+ * animations.css
+ * - @keyframes definitions (fadeInDown, fadeInUp, float)
+ * - Scroll animation classes (.scroll-animate)
+ * 
+ * EDIT WHEN: Adding new animations or modifying animation behavior
+ */
+
+/*
+ * header.css
+ * - Header container styles
+ * - Photo container and placeholder
+ * - Name (h1) styling
+ * - Tagline styling
+ * - Contact info layout and items
+ * 
+ * EDIT WHEN: Modifying header appearance or contact section
+ */
+
+/*
+ * sections.css
+ * - Education timeline styles (.education-item, .education-title, etc.)
+ * - Projects grid and cards (.project-card, .project-title, etc.)
+ * - Languages container and items
+ * 
+ * EDIT WHEN: Changing layout of education, projects, or languages sections
+ */
+
+/*
+ * components.css
+ * - Skills grid layout (.skills-grid, .skill-item)
+ * - Certificates grid and badges (.cert-badge)
+ * 
+ * EDIT WHEN: Modifying skills or certificates appearance
+ */
+
+/*
+ * responsive.css
+ * - Mobile breakpoints (@media queries)
+ * - Responsive layout adjustments
+ * 
+ * EDIT WHEN: Adjusting mobile/tablet layouts or adding new breakpoints
+ */

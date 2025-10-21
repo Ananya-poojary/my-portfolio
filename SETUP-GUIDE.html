@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup Guide - Portfolio</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+        }
+        .guide-box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 20px 0;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #a5b4fc;
+            margin-top: 25px;
+        }
+        code {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 3px 8px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+        }
+        .command {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            font-family: 'Courier New', monospace;
+            border-left: 4px solid #a5b4fc;
+        }
+        .warning {
+            background: rgba(255, 200, 0, 0.2);
+            border-left: 4px solid #ffc800;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        .step {
+            margin: 15px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        .step::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #a5b4fc;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        a {
+            color: #a5b4fc;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            padding: 12px 30px;
+            border-radius: 25px;
+            color: white;
+            text-decoration: none;
+            margin: 10px 10px 10px 0;
+            transition: transform 0.3s ease;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <h1>🚀 Portfolio Setup Guide</h1>
+
+    <div class="guide-box">
+        <h2>⚠️ Important Note</h2>
+        <div class="warning">
+            <strong>This portfolio requires a local web server to run properly!</strong>
+            <br><br>
+            The components are loaded dynamically using the Fetch API, which is blocked by browsers when opening files directly (file:// protocol) due to CORS security restrictions.
+        </div>
+    </div>
+
+    <div class="guide-box">
+        <h2>📋 Quick Start Options</h2>
+
+        <h3>Option 1: VS Code Live Server (Recommended)</h3>
+        <div class="step">Install the "Live Server" extension in VS Code</div>
+        <div class="step">Right-click on <code>index.html</code></div>
+        <div class="step">Select "Open with Live Server"</div>
+        <div class="step">Portfolio opens automatically in your browser! 🎉</div>
+
+        <h3>Option 2: Python Server</h3>
+        <div class="command">
+            # Python 3<br>
+            python -m http.server 8000<br>
+            <br>
+            # Then open: http://localhost:8000
+        </div>
+
+        <h3>Option 3: Node.js</h3>
+        <div class="command">
+            # Install serve globally<br>
+            npm install -g serve<br>
+            <br>
+            # Run server<br>
+            serve<br>
+            <br>
+            # Or use npx (no installation)<br>
+            npx serve
+        </div>
+
+        <h3>Option 4: PHP Server</h3>
+        <div class="command">
+            php -S localhost:8000<br>
+            <br>
+            # Then open: http://localhost:8000
+        </div>
+    </div>
+
+    <div class="guide-box">
+        <h2>🎨 Customization Guide</h2>
+
+        <h3>Update Your Information</h3>
+        <div class="step">Open <code>js/data.js</code></div>
+        <div class="step">Edit the portfolio data (skills, projects, etc.)</div>
+        <div class="step">Save and refresh your browser</div>
+
+        <h3>Change Colors & Styles</h3>
+        <div class="step">Navigate to the <code>css/</code> folder</div>
+        <div class="step">Edit the appropriate CSS file:
+            <ul>
+                <li><code>base.css</code> - Overall layout & colors</li>
+                <li><code>header.css</code> - Header styling</li>
+                <li><code>sections.css</code> - Section-specific styles</li>
+                <li><code>animations.css</code> - Animation effects</li>
+            </ul>
+        </div>
+
+        <h3>Add Your Photo</h3>
+        <div class="step">Place your photo in <code>assets/images/</code></div>
+        <div class="step">Open <code>components/header.html</code></div>
+        <div class="step">Replace the placeholder with:<br>
+            <code>&lt;img src="assets/images/your-photo.jpg" alt="Your Name"&gt;</code>
+        </div>
+    </div>
+
+    <div class="guide-box">
+        <h2>📁 Project Structure</h2>
+        <div class="command">
+my-portfolio/<br>
+├── index.html          # Main file<br>
+├── css/                # All styles<br>
+├── js/                 # All scripts<br>
+├── components/         # HTML sections<br>
+└── assets/             # Images & media
+        </div>
+    </div>
+
+    <div class="guide-box">
+        <h2>🔗 Useful Links</h2>
+        <a href="README.md" class="btn">📖 Read Full Documentation</a>
+        <a href="PROJECT-STRUCTURE.md" class="btn">📊 View Project Structure</a>
+    </div>
+
+    <div class="guide-box">
+        <h2>🆘 Troubleshooting</h2>
+        
+        <h3>Components not loading?</h3>
+        <div class="step">Make sure you're using a local web server (not file://)</div>
+        <div class="step">Check browser console (F12) for errors</div>
+        <div class="step">Verify all component files exist in <code>components/</code></div>
+
+        <h3>Styles not applying?</h3>
+        <div class="step">Check that all CSS files exist in <code>css/</code></div>
+        <div class="step">Clear browser cache (Ctrl+Shift+R or Cmd+Shift+R)</div>
+
+        <h3>Data not showing?</h3>
+        <div class="step">Verify <code>js/data.js</code> exists and has valid JavaScript</div>
+        <div class="step">Check browser console for JavaScript errors</div>
+    </div>
+
+    <div class="guide-box" style="text-align: center; margin-top: 40px;">
+        <h2>✨ Ready to Start?</h2>
+        <p>Choose a server option above and launch your portfolio!</p>
+        <p style="margin-top: 20px; opacity: 0.8;">Good luck with your job search! 🎯</p>
+    </div>
+</body>
+</html>
